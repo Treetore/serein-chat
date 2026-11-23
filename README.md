@@ -62,11 +62,14 @@
 
 ## 截图
 
-| 欢迎页 | 流式对话 | 思考强度 |
-| --- | --- | --- |
 
-| 余额与用量 | 服务商 | 深色 |
+| 欢迎页（浅色） | 欢迎页（深色） | 会话抽屉 |
 | --- | --- | --- |
+| ![](docs/screens/01-welcome-light.png) | ![](docs/screens/02-welcome-dark.png) | ![](docs/screens/03-drawer.png) |
+
+| 设置 | 高级参数 |
+| --- | --- |
+| ![](docs/screens/04-settings.png) | ![](docs/screens/05-advanced.png) |
 
 ## 构建
 
