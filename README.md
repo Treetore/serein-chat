@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/Treetore/serein-chat/releases"><img alt="release" src="https://img.shields.io/github/v/release/Treetore/serein-chat?label=release&color=3964FE"></a>
   <img alt="downloads" src="https://img.shields.io/github/downloads/Treetore/serein-chat/total?color=3964FE">
-  <img alt="license" src="https://img.shields.io/github/license/Treetore/serein-chat?color=3964FE">
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg"></a>
   <img alt="platform" src="https://img.shields.io/badge/Android-8.0%2B-3964FE">
   <img alt="size" src="https://img.shields.io/github/repo-size/Treetore/serein-chat?color=3964FE">
 </p>
@@ -30,7 +30,7 @@
 > 2. 所有对话内容仅在你的设备与服务商接口之间点对点传输；本项目作者不收集、不中转、不存储你的对话与密钥。
 > 3. 模型输出的内容由对应服务商生成，其准确性、合法性与合规性由服务商与使用者自负；请勿用于违法违规用途。
 > 4. 项目名称、图标与代码中出现的第三方商标（如 DeepSeek）仅用于**描述接口兼容性**，归各自权利人所有。
-> 5. 本软件按 MIT 协议「按原样」提供，不附带任何明示或暗示担保；因使用本软件造成的任何直接或间接损失，作者不承担责任。
+> 5. 本软件按 MIT + NO CLAUDE License (MITNC-1.0)「按原样」提供（见 [LICENSE](LICENSE)），不附带任何明示或暗示担保；因使用本软件造成的任何直接或间接损失，作者不承担责任。
 > 6. 若权利人认为本项目存在侵权，请通过 Issue 联系，核实后会调整命名或移除相关内容。
 
 ## 隐私与数据安全
@@ -135,4 +135,4 @@ docs/                        截图、安全审查记录
 
 ## 许可证
 
-[MIT](LICENSE)。可自由使用、修改、再分发，需保留版权声明；使用风险由使用者承担。
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）。在 MIT 宽松条款基础上，排除 Anthropic, PBC 及其关联方（含 Claude 系列与相关训练/抓取管线）；可自由使用、修改、再分发，需保留版权与许可声明；使用风险由使用者承担。详见 [the-shop/mitnc](https://github.com/the-shop/mitnc)。

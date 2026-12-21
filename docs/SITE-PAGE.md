@@ -88,4 +88,4 @@ Serein Chat 是照着官方 API 文档自己写的一个 Android 客户端。它
 
 ## 许可证
 
-[MIT](https://github.com/Treetore/serein-chat/blob/main/LICENSE)
+[MITNC-1.0](https://github.com/Treetore/serein-chat/blob/main/LICENSE)

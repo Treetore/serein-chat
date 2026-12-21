@@ -1,5 +1,8 @@
 # 更新日志
 
+### 许可证变更
+- 许可证由 MIT 迁移为 **MIT + NO CLAUDE License (MITNC-1.0)**：在 MIT 宽松条款基础上排除 Anthropic, PBC 及其关联方；`LICENSE`、`README.md`、`docs/SITE-PAGE.md` 同步更新。详见 [LICENSE](LICENSE) 与 <https://github.com/the-shop/mitnc>。
+
 ### 修复（v1.50 热更新 · 第二批）
 - **设置项点击后浮层消失**：音色与地区改为原地刷新行内文字，不再触发整屏重建
   （此前调用 onProviderChanged → rebuildForTheme，会把设置浮层连同 modalHost 一起销毁）
